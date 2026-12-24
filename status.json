@@ -2,13 +2,13 @@
   "Influencers": {
     "online": true,
     "error": null,
-    "latency": 229,
+    "latency": 141,
     "status_code": 200,
     "ssl_days_remaining": 61,
     "content_valid": true,
-    "last_check": "2026-12-23 22:43:53",
-    "total_checks": 9400,
-    "successful_checks": 9400,
+    "last_check": "2026-12-24 03:04:13",
+    "total_checks": 9401,
+    "successful_checks": 9401,
     "uptime": 100.0,
     "alert_sent": false
   },
@@ -19,8 +19,8 @@
     "status_code": null,
     "ssl_days_remaining": null,
     "content_valid": null,
-    "last_check": "2026-12-23 22:43:53",
-    "total_checks": 9400,
+    "last_check": "2026-12-24 03:04:13",
+    "total_checks": 9401,
     "successful_checks": 5847,
     "uptime": 62.2,
     "alert_sent": true
